@@ -16,6 +16,9 @@ const styles = {
       "'Helvetica Neue', Arial, -apple-system, BlinkMacSystemFont, sans-serif",
     width: "100%",
     backgroundColor: "#ffffff",
+    
+    borderRadius: "5px"
+    
   },
 
   // ---- Top row ----
